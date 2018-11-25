@@ -1,5 +1,5 @@
 ### World Coordinate
-For the sake of convenience, we assume that the world coordinate, which represents the position of the model(s), is a left-handed coordinates and the view will be projected onto x-o-y plane which is described in the following figure.
+For the sake of convenience, we assume that the world coordinate, which represents the position of the model(s), is a right-handed coordinates and the view will be projected onto x-o-y plane which is described in the following figure.
 
 ![world coordinate](https://github.com/UI233/imageTemp/raw/master/world.png)
 
